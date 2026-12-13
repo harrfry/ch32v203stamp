@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ch32v203f8p6") (type "KiCad") (uri "${KIPRJMOD}/ch32v203f8p6.kicad_sym") (options "") (descr ""))
+)
